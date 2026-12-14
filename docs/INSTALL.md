@@ -17,7 +17,7 @@ The Sine option is global for unofficial JavaScript mods. It is not scoped to th
 Repeat these steps separately in each device's Zen profile:
 
 1. Check whether **Sine Mods** appears in Zen Settings. If it does, Sine is already installed for that profile.
-2. If Sine is absent, use Sine's current upstream installation instructions. This repository does not bundle Sine or its installer.
+2. If Sine is absent, use [Sine's current installation guide](https://github.com/sineorg/docs/blob/main/src/installation.md). Its installer is separate from this project; this repository neither bundles nor runs it. If you want to avoid downloaded binaries altogether, use the manual setup option described there, which is more involved.
 3. Open Zen Settings → **Sine Mods**.
 4. Enable **Enable installing JS from unofficial sources**.
 5. Add `https://github.com/MollyMillionsDB/zen-compact-topbar-toolbar` as a custom mod.

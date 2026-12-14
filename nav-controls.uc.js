@@ -148,7 +148,7 @@
     });
 
     // Zen reparents these widgets while changing toolbar layouts. Watching
-    // only the two customization targets avoids observing page content.
+    // only the native toolbar targets and topbar avoids observing page content.
     for (const id of [
       "zen-sidebar-top-buttons-customization-target",
       "nav-bar-customization-target",
@@ -156,7 +156,10 @@
     ]) {
       const node = document.getElementById(id);
       if (node) {
-        observer.observe(node, { childList: true });
+        observer.observe(node, {
+          childList: true,
+          subtree: id === "zen-appcontent-navbar-container",
+        });
       }
     }
 

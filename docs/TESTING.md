@@ -1,5 +1,7 @@
 # Manual test and rollback
 
+**Reported target environment:** Mother is running Zen **1.26b** (Beta/stable channel), as reported by the user on 2026-12-14. This is a target for the first manual trial, not a verified compatibility result.
+
 No browser automation or live-profile test has been performed. Use this checklist for the first manual trial on Mother.
 
 ## Before installing

@@ -1,0 +1,20 @@
+/*
+ * Keep the moved XUL toolbar buttons clickable above the user's persistent
+ * top-edge hitbox. The wrapper itself retains Zen's native show/hide behavior.
+ */
+#zen-appcontent-navbar-container #compact-topbar-navigation-controls {
+  position: relative !important;
+  z-index: 102 !important;
+  display: flex !important;
+  align-items: center !important;
+  flex: 0 0 auto !important;
+  height: 100% !important;
+  pointer-events: auto !important;
+  -moz-window-dragging: no-drag;
+}
+
+#zen-appcontent-navbar-container #compact-topbar-navigation-controls > toolbarbutton {
+  flex: 0 0 auto !important;
+  pointer-events: auto !important;
+  -moz-window-dragging: no-drag;
+}

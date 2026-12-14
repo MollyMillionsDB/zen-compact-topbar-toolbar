@@ -1,0 +1,30 @@
+{
+  "id": "compact-topbar-navigation",
+  "name": "Compact Topbar Navigation",
+  "description": "Moves Zen's Back, Forward, and Reload/Stop controls into the compact-mode top strip.",
+  "homepage": "https://github.com/MollyMillionsDB/zen-compact-topbar-toolbar",
+  "readme": "https://raw.githubusercontent.com/MollyMillionsDB/zen-compact-topbar-toolbar/main/README.md",
+  "author": "MollyMillionsDB",
+  "version": "0.1.0",
+  "style": {
+    "chrome": "styles.css"
+  },
+  "scripts": {
+    "nav-controls.uc.js": {
+      "name": "Compact Topbar Navigation",
+      "description": "Moves only Back, Forward, and Reload/Stop into Zen's compact top toolbar.",
+      "include": [
+        "chrome://browser/content/browser.xhtml"
+      ]
+    }
+  },
+  "tags": [
+    "toolbar",
+    "compact-mode",
+    "navigation",
+    "chrome"
+  ],
+  "fork": [
+    "zen"
+  ]
+}
